@@ -1,0 +1,41 @@
+{
+  "id": "padron",
+  "nivel": "municipal",
+  "titulo": "Empadronamiento (padrón)",
+  "resumen": "El padrón es la lista de personas que viven en un municipio. Apuntarte se llama empadronarte. Es obligatorio para quien vive en el municipio y hace falta para otros trámites, como la tarjeta sanitaria en Cataluña.",
+  "quien": "Toda persona mayor de edad que viva en el municipio y no esté ya apuntada en él. Los menores se apuntan por medio de sus padres o tutores.",
+  "requisitos": [
+    "Vivir en el municipio.",
+    "Ser mayor de edad (los menores se inscriben con sus padres o tutores)."
+  ],
+  "documentos": [
+    "Tu documento de identidad (mira abajo cuál según tu caso).",
+    "Documento que demuestre dónde vives (cada ayuntamiento indica cuáles acepta)."
+  ],
+  "pasos": [
+    "Entra en la web de tu ayuntamiento y busca «empadronamiento».",
+    "Mira qué documentos pide y si puedes hacerlo por internet, por teléfono o en persona.",
+    "Si hace falta, pide cita en la web oficial de tu ayuntamiento.",
+    "Pide el volante o certificado de empadronamiento: te lo pedirán en otros trámites."
+  ],
+  "donde": "En tu ayuntamiento (en las grandes ciudades, en las oficinas de atención ciudadana).",
+  "errores": [
+    "Llevar documentos en otro idioma sin traducción.",
+    "Llevar fotocopias cuando piden originales."
+  ],
+  "relacionados": [
+    "tsi",
+    "tie",
+    "nie-ue"
+  ],
+  "pendiente": [
+    "Plazo legal para empadronarse tras mudarte: no consta en las fuentes leídas."
+  ],
+  "fuentes": [
+    {
+      "titulo": "Barcelona International Welcome: inscripción en el padrón",
+      "url": "https://www.barcelona.cat/internationalwelcome/en/procedure/registration-municipal-register-residents-city-barcelona"
+    }
+  ],
+  "revisado": "2026-11-27"
+}

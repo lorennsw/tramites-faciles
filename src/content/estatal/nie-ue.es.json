@@ -1,0 +1,58 @@
+{
+  "id": "nie-ue",
+  "nivel": "estatal",
+  "titulo": "Certificado de registro de ciudadano de la UE (NIE)",
+  "resumen": "Es el documento que prueba que estás inscrito en el Registro Central de Extranjeros. Es para ciudadanos de la UE, del Espacio Económico Europeo o de Suiza que van a vivir en España más de tres meses.",
+  "quien": "Ciudadanos de la UE, del EEE o de Suiza que van a residir en España más de tres meses. La Policía Nacional dice que hay que pedirlo personalmente. Si eres de fuera de la UE, mira el trámite de la TIE.",
+  "requisitos": [
+    "Cumplir los requisitos del artículo 7 del Real Decreto 240/2007 (la página oficial no los detalla aquí)."
+  ],
+  "documentos": [
+    "Pasaporte o documento de identidad en vigor.",
+    "Documentación que demuestre que cumples los requisitos del artículo 7 del RD 240/2007.",
+    "Si tu documento de identidad está caducado: copia del documento y de la solicitud de renovación.",
+    "Formulario EX18, rellenado.",
+    "Justificante de pago de la tasa 790 código 012."
+  ],
+  "pasos": [
+    "Descarga y rellena el formulario EX18.",
+    "Rellena el impreso de la tasa 790 código 012 en la web de la Policía y pagala en un banco (no hace falta tener cuenta en ese banco).",
+    "Presenta la solicitud en persona en la Oficina de Extranjería de tu provincia o, si no hay, en una comisaría de Policía.",
+    "Recibirás el certificado de forma inmediata, según la página oficial."
+  ],
+  "donde": "Oficina de Extranjería de tu provincia, o comisaría de Policía si no hay oficina.",
+  "cita": {
+    "texto": "La ficha oficial no explica cómo pedir cita para este trámite. Consulta la web de la Policía o de tu Oficina de Extranjería.",
+    "url": "https://sede.policia.gob.es/portalCiudadano/_es/tramites_extranjeria_tramite_certificadoregistro_ciudadanoue.php"
+  },
+  "tasa": "Tasa modelo 790, código 012. El importe depende del tipo de trámite: míralo en la tabla oficial de tasas antes de pagar.",
+  "plazo": "Pídelo dentro de los 3 meses siguientes a tu entrada en España. Si no te contestan, el silencio es desestimatorio.",
+  "errores": [
+    "Pagar la tasa eligiendo un tipo de trámite equivocado en el impreso."
+  ],
+  "relacionados": [
+    "padron",
+    "tsi"
+  ],
+  "pendiente": [
+    "Cómo pedir cita previa para este trámite.",
+    "Lista exacta de documentos del art. 7 RD 240/2007.",
+    "Qué pasa si se pide pasados los 3 meses.",
+    "Vigencia del certificado."
+  ],
+  "fuentes": [
+    {
+      "titulo": "Policía Nacional: certificado de registro de ciudadano de la UE",
+      "url": "https://sede.policia.gob.es/portalCiudadano/_es/tramites_extranjeria_tramite_certificadoregistro_ciudadanoue.php"
+    },
+    {
+      "titulo": "Policía Nacional: tabla de tasas",
+      "url": "https://sede.policia.gob.es/portalCiudadano/_es/tramites_extranjeria_tasas.php"
+    },
+    {
+      "titulo": "Impreso de la tasa 790-012",
+      "url": "https://sede.policia.gob.es/Tasa790_012/"
+    }
+  ],
+  "revisado": "2026-11-27"
+}

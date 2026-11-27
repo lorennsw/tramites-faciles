@@ -1,4 +1,5 @@
 import { Tabs } from 'expo-router';
+import { useTheme } from '../../lib/theme';
 
 const TABS = [
   { name: 'index', title: 'Inicio' },
@@ -9,10 +10,11 @@ const TABS = [
 ];
 
 export default function TabsLayout() {
+  const t = useTheme();
   return (
-    <Tabs>
-      {TABS.map((t) => (
-        <Tabs.Screen key={t.name} name={t.name} options={{ title: t.title }} />
+    <Tabs screenOptions={{ headerStyle: { backgroundColor: t.bg }, headerTintColor: t.text, tabBarStyle: { backgroundColor: t.card }, tabBarActiveTintColor: t.primary, tabBarInactiveTintColor: t.sub, tabBarLabelStyle: { fontSize: 13 } }}>
+      {TABS.map((x) => (
+        <Tabs.Screen key={x.name} name={x.name} options={{ title: x.title, tabBarAccessibilityLabel: x.title }} />
       ))}
     </Tabs>
   );

@@ -1,0 +1,20 @@
+{
+  "id": "tsi",
+  "nivel": "autonomico",
+  "titulo": "Tarjeta sanitaria",
+  "resumen": "La tarjeta sanitaria te permite usar la sanidad pública. La gestiona cada comunidad autónoma: en Cataluña es la tarjeta sanitaria individual (TSI) de CatSalut.",
+  "quien": "Depende de tu comunidad autónoma.",
+  "requisitos": [],
+  "documentos": [],
+  "pasos": [
+    "Elige tu comunidad al empezar la app para ver cómo se hace allí."
+  ],
+  "donde": "En tu comunidad autónoma.",
+  "errores": [],
+  "relacionados": [
+    "padron"
+  ],
+  "pendiente": [],
+  "fuentes": [],
+  "revisado": "2026-11-27"
+}

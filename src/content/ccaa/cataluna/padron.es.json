@@ -1,0 +1,11 @@
+{
+  "titulo": "Empadronamiento en Cataluña",
+  "intro": "En Cataluña el padrón lo gestiona cada ayuntamiento. En Cataluña, estar empadronado es requisito para pedir la tarjeta sanitaria (TSI).",
+  "fuentes": [
+    {
+      "titulo": "Gencat: tarjeta sanitaria individual (TSI)",
+      "url": "https://tramits.gencat.cat/es/tramits/tramits-temes/8144_-_Targeta_sanitaria_individual_TSI"
+    }
+  ],
+  "revisado": "2026-11-27"
+}

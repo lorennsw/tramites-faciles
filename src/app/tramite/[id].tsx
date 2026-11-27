@@ -1,0 +1,118 @@
+import { Stack, useLocalSearchParams } from 'expo-router';
+import { Linking, Pressable, ScrollView, Text, View } from 'react-native';
+import { usePerfil } from '../../lib/profile';
+import { resolver } from '../../lib/resolve';
+import { getComunidad } from '../../lib/territorio';
+import { useTheme } from '../../lib/theme';
+import type { Bloque, Tramite } from '../../lib/types';
+
+const CONTACTO = 'pendiente@tramitesfaciles.example'; // PENDIENTE: pon tu correo real
+
+function Seccion({ titulo, children }: { titulo: string; children: React.ReactNode }) {
+  const t = useTheme();
+  return (
+    <View style={{ marginTop: 20 }}>
+      <Text accessibilityRole="header" style={{ fontSize: 19, fontWeight: '700', color: t.text, marginBottom: 6 }}>{titulo}</Text>
+      {children}
+    </View>
+  );
+}
+function Lista({ items, numerada }: { items: string[]; numerada?: boolean }) {
+  const t = useTheme();
+  if (!items.length) return null;
+  return (
+    <>
+      {items.map((x, i) => (
+        <View key={i} style={{ flexDirection: 'row', marginBottom: 8 }}>
+          <Text style={{ width: 28, fontSize: 16, fontWeight: '700', color: t.primary }}>{numerada ? `${i + 1}.` : '•'}</Text>
+          <Text style={{ flex: 1, fontSize: 16, lineHeight: 23, color: t.text }}>{x}</Text>
+        </View>
+      ))}
+    </>
+  );
+}
+function Enlace({ titulo, url }: { titulo: string; url: string }) {
+  const t = useTheme();
+  return (
+    <Pressable onPress={() => Linking.openURL(url)} accessibilityRole="link" accessibilityLabel={`${titulo}. Abre la web oficial`} style={{ minHeight: 44, justifyContent: 'center' }}>
+      <Text style={{ fontSize: 16, color: t.primary, textDecorationLine: 'underline' }}>{titulo}</Text>
+    </Pressable>
+  );
+}
+function Cuerpo({ d }: { d: Partial<Tramite> | Bloque }) {
+  const t = useTheme();
+  return (
+    <>
+      {d.requisitos?.length ? <Seccion titulo="Requisitos"><Lista items={d.requisitos} /></Seccion> : null}
+      {d.documentos?.length ? <Seccion titulo="Documentos"><Lista items={d.documentos} /></Seccion> : null}
+      {d.pasos?.length ? <Seccion titulo="Pasos"><Lista items={d.pasos} numerada /></Seccion> : null}
+      {d.donde ? <Seccion titulo="Dónde se hace"><Text style={{ fontSize: 16, color: t.text }}>{d.donde}</Text></Seccion> : null}
+      {d.cita ? (
+        <Seccion titulo="Cómo pedir cita">
+          <Text style={{ fontSize: 16, color: t.text }}>{d.cita.texto}</Text>
+          {d.cita.url ? <Enlace titulo="Web oficial" url={d.cita.url} /> : null}
+        </Seccion>
+      ) : null}
+      {d.tasa ? <Seccion titulo="Tasa"><Text style={{ fontSize: 16, color: t.text }}>{d.tasa}</Text></Seccion> : null}
+      {d.plazo ? <Seccion titulo="Plazo"><Text style={{ fontSize: 16, color: t.text }}>{d.plazo}</Text></Seccion> : null}
+      {d.errores?.length ? <Seccion titulo="Errores frecuentes"><Lista items={d.errores} /></Seccion> : null}
+      {d.pendiente?.length ? (
+        <View style={{ backgroundColor: t.warn, padding: 12, borderRadius: 12, marginTop: 16 }}>
+          <Text style={{ fontWeight: '700', color: t.warnText, marginBottom: 4 }}>Pendiente de verificar</Text>
+          {d.pendiente.map((p, i) => <Text key={i} style={{ color: t.warnText, fontSize: 15 }}>• {p}</Text>)}
+        </View>
+      ) : null}
+    </>
+  );
+}
+
+export default function Detalle() {
+  const t = useTheme();
+  const { id } = useLocalSearchParams<{ id: string }>();
+  const { perfil } = usePerfil();
+  const r = resolver(String(id), perfil);
+  if (!r) return <Text style={{ padding: 16 }}>Trámite no encontrado.</Text>;
+  const { tramite, bloques, comunidadNoDisponible } = r;
+  const com = getComunidad(perfil.ccaa);
+  const fuentes = [...tramite.fuentes, ...bloques.flatMap((b) => b.bloque.fuentes)];
+  const revisado = [tramite.revisado, ...bloques.map((b) => b.bloque.revisado)].sort().pop();
+  const asunto = encodeURIComponent(`Error en el trámite: ${tramite.titulo}`);
+
+  return (
+    <ScrollView style={{ backgroundColor: t.bg }} contentContainerStyle={{ padding: 16, paddingBottom: 64 }}>
+      <Stack.Screen options={{ title: tramite.titulo }} />
+      <Text accessibilityRole="header" style={{ fontSize: 26, fontWeight: '700', color: t.text }}>{tramite.titulo}</Text>
+      <Text style={{ fontSize: 17, lineHeight: 25, color: t.text, marginTop: 8 }}>{tramite.resumen}</Text>
+      <Seccion titulo="¿Quién lo necesita?"><Text style={{ fontSize: 16, color: t.text }}>{tramite.quien}</Text></Seccion>
+
+      {comunidadNoDisponible && (
+        <View accessibilityRole="alert" style={{ backgroundColor: t.warn, padding: 14, borderRadius: 12, marginTop: 16 }}>
+          <Text style={{ color: t.warnText, fontSize: 16 }}>
+            Tu comunidad todavía no está disponible; te mostramos lo que es igual en toda España y el enlace a la web oficial de tu comunidad.
+          </Text>
+          {com?.webOficial ? <Enlace titulo="Web oficial de tu comunidad" url={com.webOficial} /> : <Text style={{ color: t.warnText, marginTop: 6 }}>Busca la web oficial de tu comunidad autónoma.</Text>}
+        </View>
+      )}
+
+      <Cuerpo d={tramite} />
+
+      {bloques.map(({ ambito, bloque }) => (
+        <View key={ambito} style={{ marginTop: 28, padding: 14, borderRadius: 16, borderWidth: 2, borderColor: t.primary, backgroundColor: t.card }}>
+          <Text accessibilityRole="header" style={{ fontSize: 21, fontWeight: '700', color: t.text }}>{bloque.titulo}</Text>
+          {bloque.intro ? <Text style={{ fontSize: 16, color: t.text, marginTop: 6 }}>{bloque.intro}</Text> : null}
+          <Cuerpo d={bloque} />
+        </View>
+      ))}
+
+      <Seccion titulo="Fuentes oficiales">
+        {fuentes.length ? fuentes.map((f) => <Enlace key={f.url} titulo={f.titulo} url={f.url} />) : <Text style={{ color: t.sub }}>Sin fuentes todavía.</Text>}
+        <Text style={{ color: t.sub, marginTop: 6 }}>Última revisión: {revisado}</Text>
+      </Seccion>
+
+      <Pressable onPress={() => Linking.openURL(`mailto:${CONTACTO}?subject=${asunto}`)} accessibilityRole="button" style={{ minHeight: 48, justifyContent: 'center', marginTop: 20, padding: 12, borderRadius: 12, borderWidth: 1, borderColor: t.border }}>
+        <Text style={{ fontSize: 16, color: t.text, textAlign: 'center' }}>¿Ves algún error?</Text>
+      </Pressable>
+      <Text style={{ color: t.sub, fontSize: 13, marginTop: 16 }}>Guía informativa, no asesoramiento legal. Consulta siempre la fuente oficial.</Text>
+    </ScrollView>
+  );
+}

@@ -1,0 +1,47 @@
+{
+  "titulo": "Empadronamiento en Barcelona",
+  "intro": "En Barcelona es gratuito y puedes hacerlo en persona (con cita), por teléfono o por internet. Al terminar recibes el «volant de residència», el certificado que prueba que estás empadronado.",
+  "requisitos": [
+    "Ser mayor de edad, vivir en Barcelona y no estar ya empadronado en la ciudad."
+  ],
+  "documentos": [
+    "Si eres de la UE, Suiza, Noruega, Islandia o Liechtenstein: certificado de registro de ciudadano de la UE, pasaporte o documento de identidad de tu país. Si llevas el certificado, llévalo con el pasaporte o documento de identidad.",
+    "Si eres de otro país: TIE o pasaporte.",
+    "Documentos que demuestren dónde vives (consulta cuáles en la ficha oficial).",
+    "Menores de 14 años: libro de familia o certificado de nacimiento, y documento de identidad si lo tienen."
+  ],
+  "pasos": [
+    "Reúne tus documentos. Deben estar en catalán o castellano; si no, tradúcelos con traductor jurado o por el consulado español.",
+    "Elige cómo hacerlo: cita en una oficina de atención ciudadana (OAC), teléfono 010, o internet (hace falta identificación digital).",
+    "Presencial: lleva los originales en papel.",
+    "Pide el volante de residencia: en persona te lo dan el mismo día."
+  ],
+  "donde": "Oficinas de Atención Ciudadana (OAC) del Ayuntamiento de Barcelona, teléfono 010 o por internet.",
+  "cita": {
+    "texto": "Cita en las oficinas de atención ciudadana del Ayuntamiento de Barcelona (o llama al 010).",
+    "url": "https://seuelectronica.ajuntament.barcelona.cat/oficinavirtual/es/tramit/20100001515"
+  },
+  "tasa": "Gratuito.",
+  "plazo": "Presencial: el volante se entrega el mismo día. Por teléfono: unos 7 días laborables por correo, o 24 horas si es por email.",
+  "errores": [
+    "No traducir documentos que no están en catalán o castellano.",
+    "Llevar fotocopias a una cita presencial."
+  ],
+  "pendiente": [
+    "Documentos exactos para acreditar la vivienda (la ficha se leyó solo en parte).",
+    "El enlace de cita no se ha abierto: comprobar que funciona.",
+    "«Informe de residència» para quien no tiene domicilio fijo: aclarar cuándo se necesita.",
+    "Plazo de tramitación."
+  ],
+  "fuentes": [
+    {
+      "titulo": "Barcelona International Welcome: inscripción en el padrón",
+      "url": "https://www.barcelona.cat/internationalwelcome/en/procedure/registration-municipal-register-residents-city-barcelona"
+    },
+    {
+      "titulo": "Barcelona International Welcome: volantes",
+      "url": "https://www.barcelona.cat/internationalwelcome/en/procedure/volant-de-convivencia-and-volant-de-residencia-barcelona-register-residents"
+    }
+  ],
+  "revisado": "2026-11-27"
+}
