@@ -106,7 +106,7 @@ export default function Inicio() {
       <Pressable disabled={!perfilCompleto(perfil)} onPress={() => setEditando(false)} accessibilityRole="button" accessibilityState={{ disabled: !perfilCompleto(perfil) }}
         accessibilityLabel={perfilCompleto(perfil) ? tr('inicio.verRuta') : tr('inicio.respondeTodoLabel')}
         style={{ minHeight: 52, justifyContent: 'center', marginTop: 24, padding: 14, borderRadius: 12, backgroundColor: perfilCompleto(perfil) ? t.primary : t.border }}>
-        <Text style={{ textAlign: 'center', fontSize: 18, fontWeight: '700', color: perfilCompleto(perfil) ? t.onPrimary : t.sub }}>
+        <Text style={{ textAlign: 'center', fontSize: 18, fontWeight: '700', color: perfilCompleto(perfil) ? t.onPrimary : t.text }}>
           {perfilCompleto(perfil) ? tr('inicio.verRuta') : tr('inicio.respondeTodo')}
         </Text>
       </Pressable>
