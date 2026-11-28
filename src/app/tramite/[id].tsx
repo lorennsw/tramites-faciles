@@ -6,7 +6,7 @@ import { getComunidad } from '../../lib/territorio';
 import { useTheme } from '../../lib/theme';
 import type { Bloque, Tramite } from '../../lib/types';
 
-const CONTACTO = 'pendiente@tramitesfaciles.example'; // PENDIENTE: pon tu correo real
+const CONTACTO = 'lorennsw@gmail.com';
 
 function Seccion({ titulo, children }: { titulo: string; children: React.ReactNode }) {
   const t = useTheme();
