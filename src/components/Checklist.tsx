@@ -1,6 +1,7 @@
 import * as Clipboard from 'expo-clipboard';
 import * as Haptics from 'expo-haptics';
 import { useState } from 'react';
+import { useTranslation } from 'react-i18next';
 import { Pressable, Text, View } from 'react-native';
 import { useProgreso } from '../lib/progress';
 import { textoChecklist } from '../lib/progreso';
@@ -10,6 +11,7 @@ export type Grupo = { clave: string; titulo?: string; items: string[] };
 
 export function Checklist({ titulo, grupos }: { titulo: string; grupos: Grupo[] }) {
   const t = useTheme();
+  const { t: tr } = useTranslation();
   const { progreso, marcarDoc } = useProgreso();
   const [copiado, setCopiado] = useState(false);
   const key = (g: Grupo, i: number) => `${g.clave}:${i}`;
@@ -45,8 +47,8 @@ export function Checklist({ titulo, grupos }: { titulo: string; grupos: Grupo[] 
           })}
         </View>
       ))}
-      <Pressable onPress={copiar} accessibilityRole="button" accessibilityLabel="Copiar la lista como texto" style={{ minHeight: 48, justifyContent: 'center', marginTop: 8, padding: 10, borderRadius: 12, borderWidth: 1, borderColor: t.border }}>
-        <Text style={{ textAlign: 'center', fontSize: 16, color: t.text }}>{copiado ? 'Copiado ✓' : 'Copiar lista como texto'}</Text>
+      <Pressable onPress={copiar} accessibilityRole="button" accessibilityLabel={tr('tramite.copiarLabel')} style={{ minHeight: 48, justifyContent: 'center', marginTop: 8, padding: 10, borderRadius: 12, borderWidth: 1, borderColor: t.border }}>
+        <Text style={{ textAlign: 'center', fontSize: 16, color: t.text }}>{copiado ? tr('tramite.copiado') : tr('tramite.copiar')}</Text>
       </Pressable>
     </View>
   );

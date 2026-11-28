@@ -1,4 +1,5 @@
 import { useMemo } from 'react';
+import { useTranslation } from 'react-i18next';
 import { FlatList, Linking, Platform, Pressable, Text, View } from 'react-native';
 import oficinasJson from '../../content/oficinas.json';
 import { useTheme } from '../../lib/theme';
@@ -22,13 +23,14 @@ function Mapa({ oficinas }: { oficinas: Oficina[] }) {
   // El mapa nativo no existe en Expo Go: se carga solo si está disponible (development build).
   const ML = useMemo(() => { try { return require('@maplibre/maplibre-react-native'); } catch { return null; } }, []);
   const t = useTheme();
+  const { t: tr } = useTranslation();
   const conCoord = oficinas.filter((o) => o.lat != null && o.lng != null);
   if (!ML || !conCoord.length) {
-    return <Text style={{ padding: 12, color: t.sub }}>{ML ? 'Todavía no hay oficinas con ubicación verificada.' : 'El mapa solo funciona en la app instalada (no en Expo Go). La lista de abajo funciona siempre.'}</Text>;
+    return <Text style={{ padding: 12, color: t.sub }}>{ML ? tr('mapa.sinCoord') : tr('mapa.sinExpoGo')}</Text>;
   }
   const { Map, Camera, Marker } = ML;
   return (
-    <View style={{ height: 260 }} accessibilityLabel="Mapa de oficinas. La lista de abajo tiene la misma información." >
+    <View style={{ height: 260 }} accessibilityLabel={tr('mapa.mapaLabel')}>
       <Map style={{ flex: 1 }} mapStyle={ESTILO}>
         <Camera initialViewState={{ center: [conCoord[0].lng!, conCoord[0].lat!], zoom: 14 }} />
         {conCoord.map((o) => (
@@ -42,6 +44,7 @@ function Mapa({ oficinas }: { oficinas: Oficina[] }) {
 
 export default function MapaScreen() {
   const t = useTheme();
+  const { t: tr } = useTranslation();
   return (
     <FlatList
       style={{ backgroundColor: t.bg }}
@@ -52,7 +55,7 @@ export default function MapaScreen() {
         <View>
           <Mapa oficinas={OFICINAS} />
           <Text style={{ color: t.warnText, backgroundColor: t.warn, padding: 12, borderRadius: 12, marginVertical: 12, fontSize: 15 }}>
-            Faltan por verificar las direcciones de las oficinas de Extranjería y de la Seguridad Social. Mientras tanto, usa los enlaces oficiales de cada trámite.
+            {tr('mapa.faltan')}
           </Text>
         </View>
       }
@@ -63,12 +66,12 @@ export default function MapaScreen() {
           {item.direccion ? <Text style={{ fontSize: 15, color: t.text, marginTop: 2 }}>{item.direccion}</Text> : null}
           {item.nota ? <Text style={{ fontSize: 14, color: t.sub, marginTop: 4 }}>{item.nota}</Text> : null}
           <View style={{ flexDirection: 'row', gap: 8, marginTop: 8 }}>
-            <Pressable onPress={() => Linking.openURL(item.url)} accessibilityRole="link" accessibilityLabel={`Web oficial: ${item.nombre}`} style={{ flex: 1, minHeight: 48, justifyContent: 'center', borderRadius: 12, borderWidth: 1, borderColor: t.border }}>
-              <Text style={{ textAlign: 'center', color: t.text, fontSize: 16 }}>Web oficial</Text>
+            <Pressable onPress={() => Linking.openURL(item.url)} accessibilityRole="link" accessibilityLabel={tr('mapa.webLabel', { nombre: item.nombre })} style={{ flex: 1, minHeight: 48, justifyContent: 'center', borderRadius: 12, borderWidth: 1, borderColor: t.border }}>
+              <Text style={{ textAlign: 'center', color: t.text, fontSize: 16 }}>{tr('mapa.webOficial')}</Text>
             </Pressable>
             {item.direccion || item.lat != null ? (
-              <Pressable onPress={() => comoLlegar(item)} accessibilityRole="button" accessibilityLabel={`Cómo llegar a ${item.nombre}`} style={{ flex: 1, minHeight: 48, justifyContent: 'center', borderRadius: 12, backgroundColor: t.primary }}>
-                <Text style={{ textAlign: 'center', color: t.onPrimary, fontWeight: '700', fontSize: 16 }}>Cómo llegar</Text>
+              <Pressable onPress={() => comoLlegar(item)} accessibilityRole="button" accessibilityLabel={tr('mapa.comoLlegarLabel', { nombre: item.nombre })} style={{ flex: 1, minHeight: 48, justifyContent: 'center', borderRadius: 12, backgroundColor: t.primary }}>
+                <Text style={{ textAlign: 'center', color: t.onPrimary, fontWeight: '700', fontSize: 16 }}>{tr('mapa.comoLlegar')}</Text>
               </Pressable>
             ) : null}
           </View>

@@ -1,5 +1,7 @@
 import { Stack, useLocalSearchParams } from 'expo-router';
+import { useTranslation } from 'react-i18next';
 import { Linking, Pressable, ScrollView, Text, View } from 'react-native';
+import { useContenido } from '../../lib/contenido';
 import { usePerfil } from '../../lib/profile';
 import { resolver } from '../../lib/resolve';
 import { getComunidad } from '../../lib/territorio';
@@ -35,31 +37,33 @@ function Lista({ items, numerada }: { items: string[]; numerada?: boolean }) {
 }
 function Enlace({ titulo, url }: { titulo: string; url: string }) {
   const t = useTheme();
+  const { t: tr } = useTranslation();
   return (
-    <Pressable onPress={() => Linking.openURL(url)} accessibilityRole="link" accessibilityLabel={`${titulo}. Abre la web oficial`} style={{ minHeight: 44, justifyContent: 'center' }}>
+    <Pressable onPress={() => Linking.openURL(url)} accessibilityRole="link" accessibilityLabel={tr('tramite.abrirWeb', { titulo })} style={{ minHeight: 44, justifyContent: 'center' }}>
       <Text style={{ fontSize: 16, color: t.primary, textDecorationLine: 'underline' }}>{titulo}</Text>
     </Pressable>
   );
 }
 function Cuerpo({ d }: { d: Partial<Tramite> | Bloque }) {
   const t = useTheme();
+  const { t: tr } = useTranslation();
   return (
     <>
-      {d.requisitos?.length ? <Seccion titulo="Requisitos"><Lista items={d.requisitos} /></Seccion> : null}
-      {d.pasos?.length ? <Seccion titulo="Pasos"><Lista items={d.pasos} numerada /></Seccion> : null}
-      {d.donde ? <Seccion titulo="Dónde se hace"><Text style={{ fontSize: 16, color: t.text }}>{d.donde}</Text></Seccion> : null}
+      {d.requisitos?.length ? <Seccion titulo={tr('tramite.requisitos')}><Lista items={d.requisitos} /></Seccion> : null}
+      {d.pasos?.length ? <Seccion titulo={tr('tramite.pasos')}><Lista items={d.pasos} numerada /></Seccion> : null}
+      {d.donde ? <Seccion titulo={tr('tramite.donde')}><Text style={{ fontSize: 16, color: t.text }}>{d.donde}</Text></Seccion> : null}
       {d.cita ? (
-        <Seccion titulo="Cómo pedir cita">
+        <Seccion titulo={tr('tramite.cita')}>
           <Text style={{ fontSize: 16, color: t.text }}>{d.cita.texto}</Text>
-          {d.cita.url ? <Enlace titulo="Web oficial" url={d.cita.url} /> : null}
+          {d.cita.url ? <Enlace titulo={tr('tramite.webOficial')} url={d.cita.url} /> : null}
         </Seccion>
       ) : null}
-      {d.tasa ? <Seccion titulo="Tasa"><Text style={{ fontSize: 16, color: t.text }}>{d.tasa}</Text></Seccion> : null}
-      {d.plazo ? <Seccion titulo="Plazo"><Text style={{ fontSize: 16, color: t.text }}>{d.plazo}</Text></Seccion> : null}
-      {d.errores?.length ? <Seccion titulo="Errores frecuentes"><Lista items={d.errores} /></Seccion> : null}
+      {d.tasa ? <Seccion titulo={tr('tramite.tasa')}><Text style={{ fontSize: 16, color: t.text }}>{d.tasa}</Text></Seccion> : null}
+      {d.plazo ? <Seccion titulo={tr('tramite.plazo')}><Text style={{ fontSize: 16, color: t.text }}>{d.plazo}</Text></Seccion> : null}
+      {d.errores?.length ? <Seccion titulo={tr('tramite.errores')}><Lista items={d.errores} /></Seccion> : null}
       {d.pendiente?.length ? (
         <View style={{ backgroundColor: t.warn, padding: 12, borderRadius: 12, marginTop: 16 }}>
-          <Text style={{ fontWeight: '700', color: t.warnText, marginBottom: 4 }}>Pendiente de verificar</Text>
+          <Text style={{ fontWeight: '700', color: t.warnText, marginBottom: 4 }}>{tr('tramite.pendiente')}</Text>
           {d.pendiente.map((p, i) => <Text key={i} style={{ color: t.warnText, fontSize: 15 }}>• {p}</Text>)}
         </View>
       ) : null}
@@ -70,38 +74,46 @@ function Cuerpo({ d }: { d: Partial<Tramite> | Bloque }) {
 export default function Detalle() {
   const t = useTheme();
   const { id } = useLocalSearchParams<{ id: string }>();
+  const { t: tr, i18n } = useTranslation();
+  const { contenido } = useContenido();
   const { perfil } = usePerfil();
-  const r = resolver(String(id), perfil);
-  if (!r) return <Text style={{ padding: 16 }}>Trámite no encontrado.</Text>;
-  const { tramite, bloques, comunidadNoDisponible } = r;
+  const r = resolver(String(id), perfil, contenido, i18n.language);
+  if (!r) return <Text style={{ padding: 16 }}>{tr('tramite.noEncontrado')}</Text>;
+  const { tramite, bloques, comunidadNoDisponible, traducido } = r;
   const com = getComunidad(perfil.ccaa);
   const fuentes = [...tramite.fuentes, ...bloques.flatMap((b) => b.bloque.fuentes)];
   const revisado = [tramite.revisado, ...bloques.map((b) => b.bloque.revisado)].sort().pop();
-  const asunto = encodeURIComponent(`Error en el trámite: ${tramite.titulo}`);
+  const asunto = encodeURIComponent(tr('tramite.errorAsunto', { titulo: tramite.titulo }));
 
   return (
     <ScrollView style={{ backgroundColor: t.bg }} contentContainerStyle={{ padding: 16, paddingBottom: 64 }}>
       <Stack.Screen options={{ title: tramite.titulo }} />
       <Text accessibilityRole="header" style={{ fontSize: 26, fontWeight: '700', color: t.text }}>{tramite.titulo}</Text>
       <Text style={{ fontSize: 17, lineHeight: 25, color: t.text, marginTop: 8 }}>{tramite.resumen}</Text>
-      <Seccion titulo="¿Quién lo necesita?"><Text style={{ fontSize: 16, color: t.text }}>{tramite.quien}</Text></Seccion>
+      <Seccion titulo={tr('tramite.quien')}><Text style={{ fontSize: 16, color: t.text }}>{tramite.quien}</Text></Seccion>
+
+      {!traducido && (
+        <View style={{ backgroundColor: t.warn, padding: 12, borderRadius: 12, marginTop: 16 }}>
+          <Text style={{ color: t.warnText, fontSize: 15 }}>{tr('tramite.sinTraducir')}</Text>
+        </View>
+      )}
 
       {comunidadNoDisponible && (
         <View accessibilityRole="alert" style={{ backgroundColor: t.warn, padding: 14, borderRadius: 12, marginTop: 16 }}>
           <Text style={{ color: t.warnText, fontSize: 16 }}>
-            Tu comunidad todavía no está disponible; te mostramos lo que es igual en toda España y el enlace a la web oficial de tu comunidad.
+            {tr('comun.avisoComunidad')}
           </Text>
-          {com?.webOficial ? <Enlace titulo="Web oficial de tu comunidad" url={com.webOficial} /> : <Text style={{ color: t.warnText, marginTop: 6 }}>Busca la web oficial de tu comunidad autónoma.</Text>}
+          {com?.webOficial ? <Enlace titulo={tr('tramite.webComunidad')} url={com.webOficial} /> : <Text style={{ color: t.warnText, marginTop: 6 }}>{tr('tramite.buscaWeb')}</Text>}
         </View>
       )}
 
-      <Seccion titulo="Mi progreso"><EstadoSelector id={tramite.id} /></Seccion>
+      <Seccion titulo={tr('tramite.progreso')}><EstadoSelector id={tramite.id} /></Seccion>
 
       <Cuerpo d={tramite} />
 
-      <Seccion titulo="Documentos que necesitas">
+      <Seccion titulo={tr('tramite.documentos')}>
         <Checklist
-          titulo={`Documentos: ${tramite.titulo}`}
+          titulo={tr('tramite.docsTitulo', { titulo: tramite.titulo })}
           grupos={[
             { clave: `${tramite.id}:base`, items: tramite.documentos },
             ...bloques.map((b) => ({ clave: `${tramite.id}:${b.ambito}`, titulo: b.bloque.titulo, items: b.bloque.documentos ?? [] })),
@@ -117,15 +129,15 @@ export default function Detalle() {
         </View>
       ))}
 
-      <Seccion titulo="Fuentes oficiales">
-        {fuentes.length ? fuentes.map((f) => <Enlace key={f.url} titulo={f.titulo} url={f.url} />) : <Text style={{ color: t.sub }}>Sin fuentes todavía.</Text>}
-        <Text style={{ color: t.sub, marginTop: 6 }}>Última revisión: {revisado}</Text>
+      <Seccion titulo={tr('tramite.fuentes')}>
+        {fuentes.length ? fuentes.map((f) => <Enlace key={f.url} titulo={f.titulo} url={f.url} />) : <Text style={{ color: t.sub }}>{tr('tramite.sinFuentes')}</Text>}
+        <Text style={{ color: t.sub, marginTop: 6 }}>{tr('tramite.revision', { fecha: revisado })}</Text>
       </Seccion>
 
       <Pressable onPress={() => Linking.openURL(`mailto:${CONTACTO}?subject=${asunto}`)} accessibilityRole="button" style={{ minHeight: 48, justifyContent: 'center', marginTop: 20, padding: 12, borderRadius: 12, borderWidth: 1, borderColor: t.border }}>
-        <Text style={{ fontSize: 16, color: t.text, textAlign: 'center' }}>¿Ves algún error?</Text>
+        <Text style={{ fontSize: 16, color: t.text, textAlign: 'center' }}>{tr('tramite.error')}</Text>
       </Pressable>
-      <Text style={{ color: t.sub, fontSize: 13, marginTop: 16 }}>Guía informativa, no asesoramiento legal. Consulta siempre la fuente oficial.</Text>
+      <Text style={{ color: t.sub, fontSize: 13, marginTop: 16 }}>{tr('comun.aviso')}</Text>
     </ScrollView>
   );
 }

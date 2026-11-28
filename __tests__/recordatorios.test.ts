@@ -1,6 +1,9 @@
+import i18n from 'i18next';
+import { RECURSOS } from '../src/i18n';
 import { calcularAvisos, cancelarAvisos, programarAvisos, type Notificador } from '../src/lib/recordatorios';
 
 const ahora = new Date(2026, 0, 1, 12, 0);
+beforeAll(async () => { await i18n.init({ resources: RECURSOS, lng: 'es', fallbackLng: 'es', interpolation: { escapeValue: false } }); });
 
 describe('calcularAvisos', () => {
   it('cita: día antes a las 9:00', () => {

@@ -1,0 +1,90 @@
+[
+  {
+    "termino": "NIE",
+    "def": "Foreigner Identification Number. The number that identifies you in Spain if you are a foreigner."
+  },
+  {
+    "termino": "TIE",
+    "def": "Foreigner Identity Card. The card that documents your residence authorisation if you are from outside the EU."
+  },
+  {
+    "termino": "Certificado de registro de ciudadano de la UE",
+    "def": "Document proving you are registered in the Central Register of Foreigners if you are a citizen of the EU, the EEA or Switzerland and will live in Spain for more than three months."
+  },
+  {
+    "termino": "Padrón",
+    "def": "List of the people who live in a municipality."
+  },
+  {
+    "termino": "Empadronamiento",
+    "def": "Registering in the padrón of the municipality where you live."
+  },
+  {
+    "termino": "Volante de empadronamiento",
+    "def": "Paper certifying that you are registered in the padrón. In Barcelona it is called «volant de residència»."
+  },
+  {
+    "termino": "Cita previa",
+    "def": "A time booked in advance to be attended at an office."
+  },
+  {
+    "termino": "Cl@ve",
+    "def": "System to identify yourself online with the public administration."
+  },
+  {
+    "termino": "Certificado digital",
+    "def": "File that identifies you online and is used to sign official documents."
+  },
+  {
+    "termino": "CAP",
+    "def": "Primary care centre (Centro de Atención Primaria). Your health centre."
+  },
+  {
+    "termino": "TSI",
+    "def": "Individual health card (tarjeta sanitaria individual). In Catalonia it is issued by CatSalut."
+  },
+  {
+    "termino": "CIP",
+    "def": "Personal identification code of your health card in Catalonia."
+  },
+  {
+    "termino": "CatSalut",
+    "def": "Catalan Health Service."
+  },
+  {
+    "termino": "Tasa 790",
+    "def": "Form to pay, at a bank, the fee for some immigration procedures. Code 012 is the one for the TIE and the registration certificate."
+  },
+  {
+    "termino": "EX17",
+    "def": "Form to apply for the TIE."
+  },
+  {
+    "termino": "EX18",
+    "def": "Form to apply for registration in the Central Register of Foreigners (EU citizen certificate)."
+  },
+  {
+    "termino": "Número de la Seguridad Social",
+    "def": "Number the Social Security uses to identify you. It is also called the affiliation number."
+  },
+  {
+    "termino": "TA.1",
+    "def": "Social Security form to apply for the number and to change data."
+  },
+  {
+    "termino": "Oficina de Extranjería",
+    "def": "Office where immigration procedures are submitted."
+  },
+  {
+    "termino": "OAC",
+    "def": "Citizen Service Office (Oficina de Atención Ciudadana) of the city council."
+  },
+  {
+    "termino": "SOC",
+    "def": "Public Employment Service of Catalonia (Servei Públic d'Ocupació de Catalunya)."
+  },
+  {
+    "termino": "DARDO",
+    "def": "Document proving you are registered as a jobseeker in Catalonia."
+  }
+]

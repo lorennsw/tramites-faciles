@@ -7,6 +7,8 @@ export type Item = {
   notifIds: string[];
   eventoCalendario?: string;
 };
+import i18n from '../i18n/instancia';
+
 export type Aviso = { fecha: Date; titulo: string; cuerpo: string };
 
 const HORA_AVISO = 9; // 09:00 hora local
@@ -25,8 +27,8 @@ export function calcularAvisos(item: Pick<Item, 'tipo' | 'titulo' | 'fecha'>, ah
   d.setDate(d.getDate() - dias);
   const fecha = aLas9(d);
   if (fecha.getTime() <= ahora.getTime()) return [];
-  const cuerpo = item.tipo === 'cita' ? `Mañana tienes: ${item.titulo}` : `Tu documento caduca en 60 días: ${item.titulo}`;
-  return [{ fecha, titulo: item.tipo === 'cita' ? 'Cita mañana' : 'Documento a punto de caducar', cuerpo }];
+  const cita = item.tipo === 'cita';
+  return [{ fecha, titulo: i18n.t(cita ? 'citas.avisoCita' : 'citas.avisoDoc'), cuerpo: i18n.t(cita ? 'citas.avisoCitaCuerpo' : 'citas.avisoDocCuerpo', { titulo: item.titulo }) }];
 }
 
 export type Notificador = {
