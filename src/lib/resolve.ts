@@ -2,7 +2,8 @@ import { BLOQUES, TRAMITES } from '../content';
 import type { Bloque, Tramite } from './types';
 import { getComunidad } from './territorio';
 
-export type Perfil = { ccaa?: string; municipio?: string };
+export type Motivo = 'estudiar' | 'trabajar' | 'familia' | 'otro';
+export type Perfil = { ue?: boolean; motivo?: Motivo; ccaa?: string; municipio?: string };
 export type Resuelto = {
   tramite: Tramite;
   bloques: { ambito: 'ccaa' | 'municipio'; bloque: Bloque }[];

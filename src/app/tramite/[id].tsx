@@ -5,6 +5,8 @@ import { resolver } from '../../lib/resolve';
 import { getComunidad } from '../../lib/territorio';
 import { useTheme } from '../../lib/theme';
 import type { Bloque, Tramite } from '../../lib/types';
+import { Checklist } from '../../components/Checklist';
+import { EstadoSelector } from '../../components/EstadoSelector';
 
 const CONTACTO = 'lorennsw@gmail.com';
 
@@ -44,7 +46,6 @@ function Cuerpo({ d }: { d: Partial<Tramite> | Bloque }) {
   return (
     <>
       {d.requisitos?.length ? <Seccion titulo="Requisitos"><Lista items={d.requisitos} /></Seccion> : null}
-      {d.documentos?.length ? <Seccion titulo="Documentos"><Lista items={d.documentos} /></Seccion> : null}
       {d.pasos?.length ? <Seccion titulo="Pasos"><Lista items={d.pasos} numerada /></Seccion> : null}
       {d.donde ? <Seccion titulo="Dónde se hace"><Text style={{ fontSize: 16, color: t.text }}>{d.donde}</Text></Seccion> : null}
       {d.cita ? (
@@ -94,7 +95,19 @@ export default function Detalle() {
         </View>
       )}
 
+      <Seccion titulo="Mi progreso"><EstadoSelector id={tramite.id} /></Seccion>
+
       <Cuerpo d={tramite} />
+
+      <Seccion titulo="Documentos que necesitas">
+        <Checklist
+          titulo={`Documentos: ${tramite.titulo}`}
+          grupos={[
+            { clave: `${tramite.id}:base`, items: tramite.documentos },
+            ...bloques.map((b) => ({ clave: `${tramite.id}:${b.ambito}`, titulo: b.bloque.titulo, items: b.bloque.documentos ?? [] })),
+          ]}
+        />
+      </Seccion>
 
       {bloques.map(({ ambito, bloque }) => (
         <View key={ambito} style={{ marginTop: 28, padding: 14, borderRadius: 16, borderWidth: 2, borderColor: t.primary, backgroundColor: t.card }}>
