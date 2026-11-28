@@ -32,7 +32,21 @@
           "image": "./assets/images/splash-icon.png",
           "imageWidth": 76
         }
-      ]
+      ],
+      "@react-native-community/datetimepicker",
+      [
+        "expo-notifications",
+        {
+          "color": "#2F6F5E"
+        }
+      ],
+      [
+        "expo-calendar",
+        {
+          "calendarPermission": "Trámites Fáciles añade tus citas al calendario solo cuando tú lo pides."
+        }
+      ],
+      "@maplibre/maplibre-react-native"
     ],
     "experiments": {
       "typedRoutes": true

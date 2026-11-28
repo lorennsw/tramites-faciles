@@ -1,0 +1,34 @@
+[
+  {
+    "id": "welcome-desk",
+    "nombre": "Barcelona International Welcome Desk",
+    "tipo": "Orientación (talento internacional)",
+    "direccion": "C. Roc Boronat, 117, Barcelona",
+    "url": "https://www.barcelona.cat/internationalwelcome/es/vive-e-instalate/welcome-desk",
+    "nota": "Servicio gratuito del Ayuntamiento para talento internacional y familiares."
+  },
+  {
+    "id": "ajuntament",
+    "nombre": "Ayuntamiento de Barcelona",
+    "tipo": "Ayuntamiento",
+    "direccion": "Pl. Sant Jaume, 1, 08002 Barcelona",
+    "lat": 41.38254105123274,
+    "lng": 2.177172350140966,
+    "url": "https://ajuntament.barcelona.cat/ca/",
+    "nota": "Coordenadas tomadas del enlace de ruta de la web oficial."
+  },
+  {
+    "id": "oac",
+    "nombre": "Oficinas de Atención Ciudadana (OAC)",
+    "tipo": "OAC",
+    "url": "https://ajuntament.barcelona.cat/ca/canals-de-comunicacio-ciutadana/presencials/oficines-datencio-ciutadana-oac",
+    "nota": "Aquí se hace el empadronamiento. La dirección de cada oficina está en el mapa de la web oficial."
+  },
+  {
+    "id": "cap",
+    "nombre": "¿Qué CAP te corresponde?",
+    "tipo": "CAP",
+    "url": "https://catsalut.gencat.cat/ca/centres-sanitaris/quin-cap-correspon-a-una-adreca/",
+    "nota": "Escribe tu dirección en la web de CatSalut y te dice tu centro de salud."
+  }
+]
