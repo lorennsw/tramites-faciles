@@ -1,0 +1,13 @@
+# Cada lunes comprueba los enlaces oficiales. Si hay enlaces rotos, el flujo falla y GitHub te avisa por correo.
+name: Comprobar enlaces oficiales
+on:
+  schedule: [{ cron: '17 6 * * 1' }]
+  workflow_dispatch:
+jobs:
+  enlaces:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node scripts/comprobar-enlaces.js

@@ -30,7 +30,7 @@
 
 **Categoría:** Google Play: Herramientas o Estilo de vida. App Store: Utilidades o Estilo de vida. *(No elijas «Gobierno».)*
 **Palabras clave (App Store):** trámites,NIE,TIE,padrón,extranjería,España,inmigrante,empadronamiento,Cataluña
-**URL de la política de privacidad:** `https://<tu-usuario>.github.io/<tu-repo>/privacidad.html`
+**URL de la política de privacidad:** `https://lorennsw.github.io/tramites-faciles/privacidad.html`
 **Correo de soporte:** lorennsw@gmail.com
 **Clasificación por edades:** para todos los públicos (sin violencia, sin compras, sin contenido generado por usuarios).
 

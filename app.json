@@ -68,7 +68,7 @@
       "typedRoutes": true
     },
     "extra": {
-      "contenidoUrl": ""
+      "contenidoUrl": "https://lorennsw.github.io/tramites-faciles/contenido.json"
     },
     "description": "Guía informativa y no oficial para personas extranjeras recién llegadas a España."
   }

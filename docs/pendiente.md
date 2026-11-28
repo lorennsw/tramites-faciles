@@ -2,7 +2,7 @@
 
 ## Lo tienes que rellenar tú
 - [ ] Titular, NIF y domicilio en `src/content/legal.es.json` (buscar `[PENDIENTE`). Después `npm run build:web`.
-- [ ] Cuenta de GitHub Pages activada y `extra.contenidoUrl` en `app.json`.
+- [ ] Activar GitHub Pages en lorennsw/tramites-faciles (Settings → Pages → Source: GitHub Actions). `extra.contenidoUrl` ya está en `app.json`.
 - [ ] Cuentas de Expo, Google Play (~25 €) y, si quieres iPhone, Apple Developer (~99 €/año).
 - [ ] Capturas reales de pantalla y revisión de los textos de `docs/tienda.md`.
 - [ ] Probar la app en un móvil real con TalkBack (y VoiceOver si hay iPhone): no he podido hacerlo.

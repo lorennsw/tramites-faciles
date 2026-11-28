@@ -24,8 +24,8 @@ App móvil (Android e iPhone) hecha con **React Native + Expo** para personas ex
    - **Expo**: <https://expo.dev/signup>
 5. Descarga el proyecto y las dependencias:
    ```
-   git clone https://github.com/<tu-usuario>/<tu-repo>.git
-   cd <tu-repo>\tramites-faciles
+   git clone https://github.com/lorennsw/tramites-faciles.git
+   cd tramites-faciles
    npm install
    ```
 
@@ -103,16 +103,16 @@ Abre el archivo en VS Code, cambia el texto, **actualiza la fecha en `revisado`*
 
 La app descarga, cuando hay conexión, un archivo `contenido.json` y, si falla, usa el incluido. Se prepara así:
 
-1. Sube el proyecto a GitHub. En el repositorio: **Settings → Pages → Source: GitHub Actions**.
+1. En el repositorio de GitHub (lorennsw/tramites-faciles): **Settings → Pages → Source: GitHub Actions**.
 2. Cada vez que cambies algo en `src/content/` y lo subas a la rama `main`, el flujo `.github/workflows/web.yml` regenera y publica la web.
-3. Tu web quedará en `https://<tu-usuario>.github.io/<tu-repo>/`. Allí estarán `privacidad.html`, `aviso-legal.html`… y `contenido.json`.
-4. Abre `app.json` y escribe en `extra.contenidoUrl` la dirección `https://<tu-usuario>.github.io/<tu-repo>/contenido.json`. Vuelve a compilar la app una vez.
+3. Tu web quedará en `https://lorennsw.github.io/tramites-faciles/`. Allí estarán `privacidad.html`, `aviso-legal.html`… y `contenido.json`.
+4. `app.json` ya apunta a esa dirección en `extra.contenidoUrl`. Si cambias el nombre del repositorio, cámbiala también y vuelve a compilar la app.
 
 A partir de ahí, un cambio de texto llega a todos los móviles al abrir la app o tirando de la lista de trámites hacia abajo. La app valida lo que descarga: lo inválido se ignora. Probar en local: `npm run build:web` (crea la carpeta `web/`).
 
 ## 5. Textos legales
 
-Se editan en `src/content/legal.es.json` y se ven en la app (Más) y en la web de GitHub Pages (las tiendas piden una URL pública de la política de privacidad: `https://<tu-usuario>.github.io/<tu-repo>/privacidad.html`).
+Se editan en `src/content/legal.es.json` y se ven en la app (Más) y en la web de GitHub Pages (las tiendas piden una URL pública de la política de privacidad: `https://lorennsw.github.io/tramites-faciles/privacidad.html`).
 
 **Antes de publicar, rellena:** nombre o razón social, NIF y domicilio en el aviso legal y la política de privacidad (buscan el texto `[PENDIENTE`). El correo de contacto es `lorennsw@gmail.com`.
 
