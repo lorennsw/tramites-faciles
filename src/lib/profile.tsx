@@ -3,8 +3,8 @@ import { createContext, useCallback, useContext, useEffect, useState, type React
 import type { Perfil } from './resolve';
 
 const KEY = 'tf:perfil';
-type Ctx = { perfil: Perfil; cargado: boolean; guardar: (p: Perfil) => Promise<void> };
-const C = createContext<Ctx>({ perfil: {}, cargado: false, guardar: async () => {} });
+type Ctx = { perfil: Perfil; cargado: boolean; guardar: (p: Perfil) => Promise<void>; reiniciar: () => void };
+const C = createContext<Ctx>({ perfil: {}, cargado: false, guardar: async () => {}, reiniciar: () => {} });
 
 export function ProfileProvider({ children }: { children: ReactNode }) {
   const [perfil, setPerfil] = useState<Perfil>({});
@@ -19,6 +19,6 @@ export function ProfileProvider({ children }: { children: ReactNode }) {
     setPerfil(p);
     await AsyncStorage.setItem(KEY, JSON.stringify(p)); // solo en el dispositivo
   }, []);
-  return <C.Provider value={{ perfil, cargado, guardar }}>{children}</C.Provider>;
+  return <C.Provider value={{ perfil, cargado, guardar, reiniciar: () => setPerfil({}) }}>{children}</C.Provider>;
 }
 export const usePerfil = () => useContext(C);

@@ -152,11 +152,45 @@
     "sinConexion": "No s'ha pogut actualitzar. Fem servir el contingut que ja tens.",
     "reiniciarTitulo": "Reinicia l'app",
     "reiniciarTexto": "Tanca i torna a obrir l'app perquè canviï la direcció del text.",
-    "contenidoTitulo": "Contingut"
+    "contenidoTitulo": "Contingut",
+    "legal": "Informació legal",
+    "avisoLegal": "Avís legal",
+    "privacidad": "Política de privadesa",
+    "terminos": "Termes d'ús",
+    "accesibilidad": "Accessibilitat",
+    "fuentes": "Fonts i llicències",
+    "tusDatos": "Les teves dades",
+    "tusDatosTexto": "Tot es desa només al teu mòbil. Pots endur-te'l o esborrar-lo.",
+    "exportar": "Exporta les meves dades (JSON)",
+    "exportarTitulo": "Les meves dades de Trámites Fáciles",
+    "errorExportar": "No s'ha pogut exportar.",
+    "borrarTodo": "Esborra totes les meves dades",
+    "borrarTitulo": "Esborrar totes les teves dades?",
+    "borrarTexto": "S'esborraran les teves respostes, el teu progrés, les teves cites i els recordatoris programats. No es pot desfer.",
+    "borrarConfirmar": "Esborra-ho tot",
+    "borrado": "Dades esborrades. Els recordatoris s'han cancel·lat.",
+    "version": "Versió {{v}}"
   },
   "idiomaNombre": {
     "es": "Español",
     "en": "English",
     "ca": "Català"
+  },
+  "legal": {
+    "actualizado": "Última actualització: {{fecha}}",
+    "soloEspanol": "Aquest text legal només està en castellà.",
+    "fuentesOficiales": "Fonts oficials consultades",
+    "mapa": "Mapa",
+    "tipografias": "Tipografies",
+    "tipografiaTexto": "L'app fa servir la tipografia del sistema del teu mòbil.",
+    "librerias": "Llibreries"
+  },
+  "bienvenida": {
+    "titulo": "Abans de començar",
+    "p1": "Aquesta app és una guia informativa i no oficial. No té cap relació amb cap administració pública i no dona assessorament legal.",
+    "p2": "No hi ha registre, ni analítica, ni publicitat.",
+    "p3": "El que escrius es desa només al teu mòbil. No s'envia a cap servidor. Només es descarrega contingut públic de tràmits i mapes.",
+    "p4": "Comprova sempre el web oficial abans d'actuar.",
+    "boton": "Entesos"
   }
 }

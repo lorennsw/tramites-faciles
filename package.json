@@ -40,6 +40,7 @@
   "devDependencies": {
     "@testing-library/react-native": "^14.1.0",
     "@types/jest": "^30.0.0",
+    "@types/node": "^26.6.11",
     "@types/react": "~19.3.0",
     "jest": "^30.5.2",
     "jest-expo": "^58.0.16",
@@ -54,7 +55,10 @@
     "web": "expo start --web",
     "lint": "expo lint",
     "test": "jest",
-    "build:contenido": "node scripts/build-contenido.js"
+    "build:contenido": "node scripts/build-contenido.js",
+    "build:web": "node scripts/build-web.js",
+    "licencias": "node scripts/licencias.js",
+    "enlaces": "node scripts/comprobar-enlaces.js"
   },
   "private": true,
   "jest": {

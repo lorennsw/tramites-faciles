@@ -3,8 +3,8 @@ import { createContext, useCallback, useContext, useEffect, useState, type React
 import { PROGRESO_VACIO, setEstado, toggleDoc, type Estado, type Progreso } from './progreso';
 
 const KEY = 'tf:progreso';
-type Ctx = { progreso: Progreso; cambiarEstado: (id: string, e: Estado) => void; marcarDoc: (key: string) => void };
-const C = createContext<Ctx>({ progreso: PROGRESO_VACIO, cambiarEstado: () => {}, marcarDoc: () => {} });
+type Ctx = { progreso: Progreso; cambiarEstado: (id: string, e: Estado) => void; marcarDoc: (key: string) => void; reiniciar: () => void };
+const C = createContext<Ctx>({ progreso: PROGRESO_VACIO, cambiarEstado: () => {}, marcarDoc: () => {}, reiniciar: () => {} });
 
 export function ProgressProvider({ children }: { children: ReactNode }) {
   const [progreso, setP] = useState<Progreso>(PROGRESO_VACIO);
@@ -19,7 +19,7 @@ export function ProgressProvider({ children }: { children: ReactNode }) {
     });
   }, []);
   return (
-    <C.Provider value={{ progreso, cambiarEstado: (id, e) => guardar((p) => setEstado(p, id, e)), marcarDoc: (k) => guardar((p) => toggleDoc(p, k)) }}>
+    <C.Provider value={{ progreso, cambiarEstado: (id, e) => guardar((p) => setEstado(p, id, e)), marcarDoc: (k) => guardar((p) => toggleDoc(p, k)), reiniciar: () => setP(PROGRESO_VACIO) }}>
       {children}
     </C.Provider>
   );

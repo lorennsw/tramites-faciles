@@ -1,0 +1,134 @@
+[
+  {
+    "nombre": "@expo/ui",
+    "licencia": "MIT"
+  },
+  {
+    "nombre": "@maplibre/maplibre-react-native",
+    "licencia": "MIT"
+  },
+  {
+    "nombre": "@react-native-async-storage/async-storage",
+    "licencia": "MIT"
+  },
+  {
+    "nombre": "@react-native-community/datetimepicker",
+    "licencia": "MIT"
+  },
+  {
+    "nombre": "expo",
+    "licencia": "MIT"
+  },
+  {
+    "nombre": "expo-calendar",
+    "licencia": "MIT"
+  },
+  {
+    "nombre": "expo-clipboard",
+    "licencia": "MIT"
+  },
+  {
+    "nombre": "expo-constants",
+    "licencia": "MIT"
+  },
+  {
+    "nombre": "expo-device",
+    "licencia": "MIT"
+  },
+  {
+    "nombre": "expo-font",
+    "licencia": "MIT"
+  },
+  {
+    "nombre": "expo-glass-effect",
+    "licencia": "MIT"
+  },
+  {
+    "nombre": "expo-haptics",
+    "licencia": "MIT"
+  },
+  {
+    "nombre": "expo-image",
+    "licencia": "MIT"
+  },
+  {
+    "nombre": "expo-linking",
+    "licencia": "MIT"
+  },
+  {
+    "nombre": "expo-localization",
+    "licencia": "MIT"
+  },
+  {
+    "nombre": "expo-notifications",
+    "licencia": "MIT"
+  },
+  {
+    "nombre": "expo-router",
+    "licencia": "MIT"
+  },
+  {
+    "nombre": "expo-splash-screen",
+    "licencia": "MIT"
+  },
+  {
+    "nombre": "expo-status-bar",
+    "licencia": "MIT"
+  },
+  {
+    "nombre": "expo-symbols",
+    "licencia": "MIT"
+  },
+  {
+    "nombre": "expo-system-ui",
+    "licencia": "MIT"
+  },
+  {
+    "nombre": "expo-web-browser",
+    "licencia": "MIT"
+  },
+  {
+    "nombre": "i18next",
+    "licencia": "MIT"
+  },
+  {
+    "nombre": "react",
+    "licencia": "MIT"
+  },
+  {
+    "nombre": "react-dom",
+    "licencia": "MIT"
+  },
+  {
+    "nombre": "react-i18next",
+    "licencia": "MIT"
+  },
+  {
+    "nombre": "react-native",
+    "licencia": "MIT"
+  },
+  {
+    "nombre": "react-native-gesture-handler",
+    "licencia": "MIT"
+  },
+  {
+    "nombre": "react-native-reanimated",
+    "licencia": "MIT"
+  },
+  {
+    "nombre": "react-native-safe-area-context",
+    "licencia": "MIT"
+  },
+  {
+    "nombre": "react-native-screens",
+    "licencia": "MIT"
+  },
+  {
+    "nombre": "react-native-web",
+    "licencia": "MIT"
+  },
+  {
+    "nombre": "react-native-worklets",
+    "licencia": "MIT"
+  }
+]

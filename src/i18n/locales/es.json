@@ -152,11 +152,45 @@
     "sinConexion": "No se pudo actualizar. Usamos el contenido que ya tienes.",
     "reiniciarTitulo": "Reinicia la app",
     "reiniciarTexto": "Cierra y vuelve a abrir la app para que cambie la dirección del texto.",
-    "contenidoTitulo": "Contenido"
+    "contenidoTitulo": "Contenido",
+    "legal": "Información legal",
+    "avisoLegal": "Aviso legal",
+    "privacidad": "Política de privacidad",
+    "terminos": "Términos de uso",
+    "accesibilidad": "Accesibilidad",
+    "fuentes": "Fuentes y licencias",
+    "tusDatos": "Tus datos",
+    "tusDatosTexto": "Todo se guarda solo en tu móvil. Puedes llevártelo o borrarlo.",
+    "exportar": "Exportar mis datos (JSON)",
+    "exportarTitulo": "Mis datos de Trámites Fáciles",
+    "errorExportar": "No se pudo exportar.",
+    "borrarTodo": "Borrar todos mis datos",
+    "borrarTitulo": "¿Borrar todos tus datos?",
+    "borrarTexto": "Se borrarán tus respuestas, tu progreso, tus citas y los recordatorios programados. No se puede deshacer.",
+    "borrarConfirmar": "Borrar todo",
+    "borrado": "Datos borrados. Los recordatorios se han cancelado.",
+    "version": "Versión {{v}}"
   },
   "idiomaNombre": {
     "es": "Español",
     "en": "English",
     "ca": "Català"
+  },
+  "legal": {
+    "actualizado": "Última actualización: {{fecha}}",
+    "soloEspanol": "Este texto legal está solo en español.",
+    "fuentesOficiales": "Fuentes oficiales consultadas",
+    "mapa": "Mapa",
+    "tipografias": "Tipografías",
+    "tipografiaTexto": "La app usa la tipografía del sistema de tu móvil.",
+    "librerias": "Librerías"
+  },
+  "bienvenida": {
+    "titulo": "Antes de empezar",
+    "p1": "Esta app es una guía informativa y no oficial. No tiene relación con ninguna administración pública y no da asesoramiento legal.",
+    "p2": "No hay registro, ni analítica, ni publicidad.",
+    "p3": "Lo que escribes se guarda solo en tu móvil. No se envía a ningún servidor. Solo se descarga contenido público de trámites y mapas.",
+    "p4": "Comprueba siempre la web oficial antes de actuar.",
+    "boton": "Entendido"
   }
 }

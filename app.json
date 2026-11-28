@@ -8,17 +8,23 @@
     "scheme": "tramitesfaciles",
     "userInterfaceStyle": "automatic",
     "ios": {
-      "bundleIdentifier": "app.tramitesfaciles"
+      "bundleIdentifier": "app.tramitesfaciles",
+      "supportsTablet": true,
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false,
+        "NSCalendarsUsageDescription": "Trámites Fáciles añade tus citas al calendario solo cuando tú lo pides.",
+        "NSCalendarsFullAccessUsageDescription": "Trámites Fáciles añade tus citas al calendario solo cuando tú lo pides."
+      }
     },
     "android": {
+      "package": "app.tramitesfaciles",
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
+        "backgroundColor": "#2F6F5E",
         "foregroundImage": "./assets/images/android-icon-foreground.png",
         "backgroundImage": "./assets/images/android-icon-background.png",
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
       },
-      "predictiveBackGestureEnabled": false,
-      "package": "app.tramitesfaciles"
+      "predictiveBackGestureEnabled": false
     },
     "web": {
       "favicon": "./assets/images/favicon.png"
@@ -28,9 +34,13 @@
       [
         "expo-splash-screen",
         {
-          "backgroundColor": "#208AEF",
+          "backgroundColor": "#FBF8F3",
           "image": "./assets/images/splash-icon.png",
-          "imageWidth": 76
+          "imageWidth": 200,
+          "dark": {
+            "backgroundColor": "#14181A",
+            "image": "./assets/images/splash-icon-dark.png"
+          }
         }
       ],
       "@react-native-community/datetimepicker",
@@ -59,6 +69,7 @@
     },
     "extra": {
       "contenidoUrl": ""
-    }
+    },
+    "description": "Guía informativa y no oficial para personas extranjeras recién llegadas a España."
   }
 }

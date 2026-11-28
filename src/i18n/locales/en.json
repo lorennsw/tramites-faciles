@@ -152,11 +152,45 @@
     "sinConexion": "Could not update. We use the content you already have.",
     "reiniciarTitulo": "Restart the app",
     "reiniciarTexto": "Close and reopen the app so the text direction changes.",
-    "contenidoTitulo": "Content"
+    "contenidoTitulo": "Content",
+    "legal": "Legal information",
+    "avisoLegal": "Legal notice",
+    "privacidad": "Privacy policy",
+    "terminos": "Terms of use",
+    "accesibilidad": "Accessibility",
+    "fuentes": "Sources and licences",
+    "tusDatos": "Your data",
+    "tusDatosTexto": "Everything is stored only on your phone. You can take it with you or delete it.",
+    "exportar": "Export my data (JSON)",
+    "exportarTitulo": "My Trámites Fáciles data",
+    "errorExportar": "Could not export.",
+    "borrarTodo": "Delete all my data",
+    "borrarTitulo": "Delete all your data?",
+    "borrarTexto": "Your answers, progress, appointments and scheduled reminders will be deleted. This cannot be undone.",
+    "borrarConfirmar": "Delete everything",
+    "borrado": "Data deleted. Reminders were cancelled.",
+    "version": "Version {{v}}"
   },
   "idiomaNombre": {
     "es": "Español",
     "en": "English",
     "ca": "Català"
+  },
+  "legal": {
+    "actualizado": "Last updated: {{fecha}}",
+    "soloEspanol": "This legal text is only available in Spanish.",
+    "fuentesOficiales": "Official sources consulted",
+    "mapa": "Map",
+    "tipografias": "Fonts",
+    "tipografiaTexto": "The app uses your phone's system font.",
+    "librerias": "Libraries"
+  },
+  "bienvenida": {
+    "titulo": "Before you start",
+    "p1": "This app is an informational, unofficial guide. It has no relation to any public administration and gives no legal advice.",
+    "p2": "There is no sign-up, no analytics and no advertising.",
+    "p3": "What you write is stored only on your phone. It is not sent to any server. Only public procedure content and maps are downloaded.",
+    "p4": "Always check the official website before acting.",
+    "boton": "Got it"
   }
 }

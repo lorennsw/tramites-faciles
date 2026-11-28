@@ -1,5 +1,8 @@
 import { Stack } from 'expo-router';
+import AsyncStorage from '@react-native-async-storage/async-storage';
 import { useEffect, useState } from 'react';
+import { Bienvenida } from '../components/Bienvenida';
+import { CLAVE_BIENVENIDA } from '../lib/datos';
 import { useTranslation } from 'react-i18next';
 import { CitasProvider } from '../lib/citas';
 import { ContenidoProvider } from '../lib/contenido';
@@ -13,11 +16,14 @@ export default function RootLayout() {
   const t = useTheme();
   const { t: tr } = useTranslation();
   const [listo, setListo] = useState(false);
+  const [vista, setVista] = useState<boolean | null>(null);
   useEffect(() => {
     configurarNotificaciones();
     iniciarI18n().finally(() => setListo(true));
+    AsyncStorage.getItem(CLAVE_BIENVENIDA).then((v) => setVista(v === '1')).catch(() => setVista(true));
   }, []);
-  if (!listo) return null;
+  if (!listo || vista === null) return null;
+  if (!vista) return <Bienvenida onEntendido={() => { AsyncStorage.setItem(CLAVE_BIENVENIDA, '1').catch(() => {}); setVista(true); }} />;
   return (
     <ContenidoProvider>
       <ProfileProvider>

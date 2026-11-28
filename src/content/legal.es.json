@@ -1,0 +1,193 @@
+{
+  "aviso-legal": {
+    "titulo": "Aviso legal",
+    "actualizado": "2026-11-28",
+    "secciones": [
+      {
+        "h": "Titular del servicio (LSSI)",
+        "p": [
+          "Nombre o razón social: [PENDIENTE: lo rellena el titular]",
+          "NIF: [PENDIENTE]",
+          "Domicilio: [PENDIENTE]",
+          "Correo de contacto: lorennsw@gmail.com"
+        ]
+      },
+      {
+        "h": "Qué es esta app",
+        "p": [
+          "Trámites Fáciles es una app gratuita que ofrece una guía informativa sobre trámites básicos para personas extranjeras recién llegadas a España.",
+          "No es una app oficial: es gratuita y está sin relación con ninguna administración pública (ni estatal, ni autonómica, ni municipal). No usa escudos, logotipos ni colores institucionales.",
+          "La app no reserva citas, no las vende ni intermedia en ellas, y no cobra por trámites que son gratuitos."
+        ]
+      },
+      {
+        "h": "Enlaces",
+        "p": [
+          "La app enlaza a páginas web oficiales. El titular no controla esas páginas y no es responsable de su contenido."
+        ]
+      },
+      {
+        "h": "Propiedad intelectual",
+        "p": [
+          "Los textos y el diseño de la app son del titular. Los datos de mapas son de OpenStreetMap (© colaboradores de OpenStreetMap). Consulta «Fuentes y licencias» para las librerías usadas."
+        ]
+      },
+      {
+        "h": "Ley aplicable",
+        "p": [
+          "Este aviso se rige por la ley española."
+        ]
+      }
+    ]
+  },
+  "privacidad": {
+    "titulo": "Política de privacidad",
+    "actualizado": "2026-11-28",
+    "secciones": [
+      {
+        "h": "Resumen",
+        "p": [
+          "No hay cuentas, ni analítica, ni publicidad, ni cookies.",
+          "Todo lo que escribes en la app se guarda solo en tu móvil. No hay base de datos en ningún servidor.",
+          "Tu situación migratoria, tu nacionalidad y cualquier dato de «Mi ruta» no salen nunca de tu dispositivo."
+        ]
+      },
+      {
+        "h": "Responsable",
+        "p": [
+          "Titular: [PENDIENTE: nombre o razón social], NIF [PENDIENTE], domicilio [PENDIENTE]. Contacto: lorennsw@gmail.com.",
+          "El titular no recibe ni conserva datos personales de las personas que usan la app."
+        ]
+      },
+      {
+        "h": "Qué se guarda en tu móvil",
+        "p": [
+          "Tus respuestas de «Mi ruta» (si eres ciudadano de la UE, motivo del viaje, comunidad y municipio).",
+          "El estado de cada trámite y las casillas de documentos que marcas.",
+          "Tus citas y fechas de caducidad de documentos.",
+          "Tu idioma, el contenido actualizado descargado y que ya has visto la pantalla de bienvenida.",
+          "Esta información usa el almacenamiento local de la app, necesario para que funcione. Puedes exportarla o borrarla cuando quieras en Más → Tus datos."
+        ]
+      },
+      {
+        "h": "Notificaciones y calendario",
+        "p": [
+          "Los recordatorios son notificaciones locales programadas en tu móvil. No pasan por ningún servidor.",
+          "El permiso de notificaciones se pide cuando guardas tu primera cita. El permiso de calendario solo se pide si pulsas «Añadir al calendario»."
+        ]
+      },
+      {
+        "h": "Conexiones a internet",
+        "p": [
+          "La app funciona sin conexión. Cuando hay conexión hace estas descargas de contenido público, sin enviar ninguno de tus datos:",
+          "Contenido actualizado de los trámites: se descarga desde GitHub (GitHub Pages). GitHub puede ver tu dirección IP y los datos técnicos habituales de una conexión.",
+          "Mapa: las imágenes del mapa se descargan de los servidores de OpenStreetMap, que pueden ver tu dirección IP y la zona que miras.",
+          "Actualizaciones de la app: si se activan, las sirve Expo (EAS Update), que puede ver tu dirección IP, la versión y la plataforma.",
+          "Esos proveedores tratan esos datos técnicos bajo sus propias políticas.",
+          "Los enlaces a webs oficiales y a las apps de mapas se abren fuera de la app y se rigen por la política de cada una."
+        ]
+      },
+      {
+        "h": "Base legal",
+        "p": [
+          "El titular no trata datos personales en servidores. Los datos de tu móvil los decides tú y se quedan en él."
+        ]
+      },
+      {
+        "h": "Tus derechos (RGPD y LOPDGDD)",
+        "p": [
+          "Puedes acceder a tus datos, corregirlos, borrarlos y llevártelos: todo se hace directamente en la app (Más → Tus datos).",
+          "También puedes escribir a lorennsw@gmail.com.",
+          "Si crees que se han vulnerado tus derechos, puedes reclamar ante la Agencia Española de Protección de Datos (www.aepd.es)."
+        ]
+      },
+      {
+        "h": "Edad",
+        "p": [
+          "La app no recoge datos personales, por lo que es apta para todos los públicos."
+        ]
+      },
+      {
+        "h": "Cambios",
+        "p": [
+          "Si cambia esta política, se publicará aquí con su fecha. La app no puede cambiar lo que hace con tus datos sin que se actualice esta política."
+        ]
+      }
+    ]
+  },
+  "terminos": {
+    "titulo": "Términos de uso y descargo",
+    "actualizado": "2026-11-28",
+    "secciones": [
+      {
+        "h": "Guía informativa, no asesoramiento legal",
+        "p": [
+          "La información de la app es solo informativa. No es asesoramiento legal y no sustituye a un profesional.",
+          "Para casos complicados (recursos, denegaciones, situación irregular), acude a servicios oficiales y gratuitos de orientación: oficinas municipales de atención a personas migrantes, colegios de abogados y entidades sociales."
+        ]
+      },
+      {
+        "h": "La normativa cambia",
+        "p": [
+          "Los requisitos, plazos, tasas y formularios cambian. Cada trámite muestra la fecha de su última revisión y sus fuentes oficiales.",
+          "Comprueba siempre la web oficial antes de actuar. Si algo está marcado como «pendiente de verificar», no lo des por cierto."
+        ]
+      },
+      {
+        "h": "Limitación de responsabilidad",
+        "p": [
+          "El titular hace lo posible por que la información sea correcta, pero no garantiza que esté completa ni actualizada. No se hace responsable de las decisiones que tomes basándote solo en esta app, dentro de lo que permita la ley.",
+          "Esto no limita los derechos que la ley te reconoce como consumidor."
+        ]
+      },
+      {
+        "h": "Uso",
+        "p": [
+          "La app es gratuita. Está prohibido usarla para automatizar o reservar citas previas, o para engañar a terceros.",
+          "La app nunca te pedirá fotos de documentos, pasaportes ni números de NIE."
+        ]
+      },
+      {
+        "h": "Ley aplicable",
+        "p": [
+          "Estos términos se rigen por la ley española."
+        ]
+      }
+    ]
+  },
+  "accesibilidad": {
+    "titulo": "Declaración de accesibilidad",
+    "actualizado": "2026-11-28",
+    "secciones": [
+      {
+        "h": "Compromiso",
+        "p": [
+          "Nuestro objetivo es cumplir las pautas WCAG 2.1 nivel AA, adaptadas a una app móvil."
+        ]
+      },
+      {
+        "h": "Estado actual",
+        "p": [
+          "Estado: cumplimiento parcial y sin auditoría externa. Esta declaración se basa en una revisión del equipo, no en la auditoría de un tercero.",
+          "Lo que hemos hecho: contraste de color suficiente en modo claro y oscuro; etiquetas, roles y estados de accesibilidad en los controles para TalkBack y VoiceOver; zonas táctiles de al menos 44×44 puntos; tamaño de letra del sistema; nada se indica solo con color; textos en lectura fácil.",
+          "Idiomas: español, inglés y catalán. El árabe y el urdu (de derecha a izquierda) están preparados pero todavía no se ofrecen."
+        ]
+      },
+      {
+        "h": "Limitaciones conocidas",
+        "p": [
+          "El mapa no es plenamente accesible. La lista de oficinas, justo debajo del mapa, tiene la misma información y sí lo es.",
+          "No se han hecho todavía pruebas con personas usuarias de lectores de pantalla.",
+          "Parte del contenido de los trámites aún no está traducido al inglés y al catalán y se muestra en español."
+        ]
+      },
+      {
+        "h": "Contacto",
+        "p": [
+          "Si encuentras una barrera de accesibilidad, escribe a lorennsw@gmail.com.",
+          "Si no recibes respuesta satisfactoria, puedes reclamar ante la autoridad competente en materia de accesibilidad."
+        ]
+      }
+    ]
+  }
+}
