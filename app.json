@@ -24,7 +24,11 @@
         "backgroundImage": "./assets/images/android-icon-background.png",
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
       },
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "permissions": [
+        "android.permission.READ_CALENDAR",
+        "android.permission.WRITE_CALENDAR"
+      ]
     },
     "web": {
       "favicon": "./assets/images/favicon.png"
@@ -68,8 +72,18 @@
       "typedRoutes": true
     },
     "extra": {
-      "contenidoUrl": "https://lorennsw.github.io/tramites-faciles/contenido.json"
+      "contenidoUrl": "https://lorennsw.github.io/tramites-faciles/contenido.json",
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "supportsRTL": true,
+      "eas": {
+        "projectId": "bf0f7e99-494d-4463-a45f-ad827455d254"
+      }
     },
-    "description": "Guía informativa y no oficial para personas extranjeras recién llegadas a España."
+    "description": "Guía informativa y no oficial para personas extranjeras recién llegadas a España.",
+    "owner": "lorenn_sw"
   }
 }
