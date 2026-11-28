@@ -1,0 +1,23 @@
+{
+  "id": "orientacion",
+  "nivel": "municipal",
+  "titulo": "Ayuda y orientación gratuita",
+  "resumen": "Esta app es una guía informativa y no da asesoramiento legal. Si tu caso es complicado (un recurso, una denegación, una situación irregular), pide orientación a servicios oficiales y gratuitos.",
+  "quien": "Cualquier persona con un caso que la guía no cubre.",
+  "requisitos": [],
+  "documentos": [],
+  "pasos": [
+    "Llama al 010 (teléfono de información del Ayuntamiento de Barcelona) y pregunta por orientación a personas migrantes.",
+    "Pregunta también en el colegio de abogados de tu zona por el servicio de orientación jurídica gratuita y en entidades sociales de tu barrio."
+  ],
+  "donde": "En el servicio municipal de tu ayuntamiento, el colegio de abogados y entidades sociales.",
+  "errores": [],
+  "relacionados": [],
+  "pendiente": [
+    "Servicios municipales de atención a personas migrantes en Barcelona (SAIER): no se pudo confirmar su web oficial, dirección ni teléfono.",
+    "Servicio de orientación jurídica del Colegio de la Abogacía de Barcelona: no se pudo leer su web.",
+    "Entidades sociales: sin verificar."
+  ],
+  "fuentes": [],
+  "revisado": "2026-11-28"
+}

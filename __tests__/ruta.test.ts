@@ -22,7 +22,8 @@ describe('rutaPara: todas las combinaciones', () => {
           const r = rutaPara({ ue, motivo, ccaa } as Perfil);
           expect(r[0]).toBe('padron');
           expect(r[1]).toBe(ue ? 'nie-ue' : 'tie');
-          expect(r[r.length - 1]).toBe('tsi');
+          expect(r).toEqual(expect.arrayContaining(['seguridad-social', 'tsi', 'banco']));
+          expect(r.includes('soc')).toBe(motivo === 'trabajar' && ccaa === 'cataluna');
           expect(r.indexOf('padron')).toBeLessThan(r.indexOf('tsi'));
         });
       }

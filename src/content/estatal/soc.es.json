@@ -1,0 +1,21 @@
+{
+  "id": "soc",
+  "nivel": "autonomico",
+  "titulo": "Inscribirte para buscar trabajo",
+  "resumen": "Cada comunidad tiene un servicio público de empleo donde puedes inscribirte como persona que busca trabajo. Da acceso a orientación, formación y ofertas de trabajo. En Cataluña es el SOC.",
+  "quien": "Depende de tu comunidad autónoma.",
+  "requisitos": [],
+  "documentos": [],
+  "pasos": [
+    "Elige tu comunidad al empezar la app para ver cómo se hace allí."
+  ],
+  "donde": "En el servicio público de empleo de tu comunidad.",
+  "errores": [],
+  "relacionados": [
+    "seguridad-social",
+    "nie-ue"
+  ],
+  "pendiente": [],
+  "fuentes": [],
+  "revisado": "2026-11-28"
+}

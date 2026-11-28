@@ -1,0 +1,55 @@
+{
+  "id": "seguridad-social",
+  "nivel": "estatal",
+  "titulo": "Número de la Seguridad Social",
+  "resumen": "Es el número con el que la Seguridad Social te identifica. También se llama número de afiliación. Lo necesitas para trabajar y para recibir prestaciones. Puede que ya tengas uno si has trabajado antes en España.",
+  "quien": "Cualquier persona que no tenga todavía un número de la Seguridad Social. Si no sabes si lo tienes, puedes comprobarlo en tu área personal de la Seguridad Social.",
+  "requisitos": [
+    "Tener DNI o NIE (la página oficial los pide como datos identificativos)."
+  ],
+  "documentos": [
+    "Tu DNI o NIE.",
+    "Teléfono móvil y correo electrónico.",
+    "Tu domicilio habitual.",
+    "Si no tienes Cl@ve ni certificado digital: un selfie y una foto de tu documento de identidad."
+  ],
+  "pasos": [
+    "Comprueba si ya tienes número (área personal de la Seguridad Social).",
+    "Descarga y rellena el modelo TA.1 antes de empezar el trámite (lo recomienda la página oficial).",
+    "Entra en «Solicitar el número de la Seguridad Social» en la web de la Seguridad Social.",
+    "Elige cómo te identificas: Cl@ve, DNIe, certificado electrónico, o «ninguno de los anteriores» (selfie y foto del documento).",
+    "Rellena los datos y envía la solicitud."
+  ],
+  "donde": "Por internet, en la web de la Seguridad Social (trámite «Solicitar NUSS»).",
+  "cita": {
+    "texto": "La página oficial no menciona cita previa.",
+    "url": "https://portal.seg-social.gob.es/wps/portal/importass/importass/Categorias/Altas%2C+bajas+y+modificaciones/Altas+y+afiliacion+de+trabajadores/Solicitar+el+numero+de+la+Seguridad+Social"
+  },
+  "plazo": "Puedes solicitarlo en cualquier momento.",
+  "errores": [
+    "Pedir un número nuevo cuando ya tenías uno de un trabajo anterior: compruébalo primero."
+  ],
+  "relacionados": [
+    "nie-ue",
+    "tie",
+    "tsi"
+  ],
+  "pendiente": [
+    "Coste: la página oficial no lo indica.",
+    "Contenido del modelo TA.1 (el PDF no se pudo leer).",
+    "Si hace falta cita para hacerlo en persona y dónde.",
+    "Plazo en que te dan el número.",
+    "Qué hacer si no tienes NIE todavía."
+  ],
+  "fuentes": [
+    {
+      "titulo": "Seguridad Social: solicitar el número",
+      "url": "https://portal.seg-social.gob.es/wps/portal/importass/importass/Categorias/Altas%2C+bajas+y+modificaciones/Altas+y+afiliacion+de+trabajadores/Solicitar+el+numero+de+la+Seguridad+Social"
+    },
+    {
+      "titulo": "Modelo TA.1",
+      "url": "https://www.seg-social.es/descarga/es/365"
+    }
+  ],
+  "revisado": "2026-11-28"
+}

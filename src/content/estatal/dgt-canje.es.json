@@ -1,0 +1,55 @@
+{
+  "id": "dgt-canje",
+  "nivel": "estatal",
+  "titulo": "Canjear el carnet de conducir extranjero",
+  "resumen": "Si vives en España, puede que tengas que cambiar tu carnet extranjero por uno español. Depende de tu país. Con un carnet de un país de fuera de la UE solo puedes conducir 6 meses desde que resides en España.",
+  "quien": "Personas con carnet de conducir extranjero que viven en España. Si tu carnet es de la UE o del EEE, sigue siendo válido mientras esté en vigor y el canje es voluntario.",
+  "requisitos": [
+    "Carnet de la UE/EEE: no hay obligación de canjear.",
+    "Carnet de un país con convenio con España: se puede canjear.",
+    "Carnet de otros países: no se puede canjear; hay que obtener un permiso nuevo en España.",
+    "No se canjean los carnés obtenidos después de firmarse el convenio si ya eras residente legal en España."
+  ],
+  "documentos": [
+    "Impreso de solicitud de canje (Mod. 03).",
+    "Otros documentos: la DGT los detalla en sus páginas por país."
+  ],
+  "pasos": [
+    "Mira en la web de la DGT si tu país tiene convenio.",
+    "Descarga y rellena el impreso Mod. 03.",
+    "Pide cita en la Jefatura de Tráfico.",
+    "Presenta la solicitud en persona."
+  ],
+  "donde": "En una Jefatura de Tráfico (el trámite es presencial).",
+  "cita": {
+    "texto": "La página de canjes no indica una cita propia. La DGT tiene una cita previa general.",
+    "url": "https://sede.dgt.gob.es/es/otros-tramites/cita-previa/"
+  },
+  "tasa": "Hay una tasa de la DGT. El importe no está verificado: míralo en la web de la DGT.",
+  "plazo": "Carnet de fuera de la UE: válido 6 meses desde que resides en España.",
+  "errores": [
+    "Esperar a que pasen los 6 meses: después no puedes conducir con ese carnet."
+  ],
+  "relacionados": [
+    "padron",
+    "tie"
+  ],
+  "pendiente": [
+    "Importe de las tasas.",
+    "Documentos exactos y requisitos por país.",
+    "URL exacta de la cita para canjes.",
+    "Lista actual de países con convenio (consulta la web de la DGT).",
+    "Si los 6 meses cuentan desde el empadronamiento o desde la residencia normal."
+  ],
+  "fuentes": [
+    {
+      "titulo": "DGT: canje de permisos extranjeros",
+      "url": "https://sede.dgt.gob.es/es/permisos-de-conducir/canjes-de-permisos/canjes-de-permisos-extranjeros/"
+    },
+    {
+      "titulo": "DGT: países con convenio",
+      "url": "https://www.dgt.es/nuestros-servicios/permisos-de-conducir/permisos-extranjeros-y-de-fuerzas-y-cuerpos-de-seguridad/canjes-de-permisos/paises-con-convenio-de-canjes/"
+    }
+  ],
+  "revisado": "2026-11-28"
+}

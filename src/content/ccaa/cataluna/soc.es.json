@@ -1,0 +1,39 @@
+{
+  "titulo": "SOC: Servei Públic d'Ocupació de Catalunya",
+  "intro": "La inscripción es gratuita y voluntaria, salvo para quien cobra prestaciones por desempleo, que debe inscribirse. Da acceso a formación, orientación profesional y ofertas de trabajo.",
+  "requisitos": [
+    "Personas extranjeras: la página habla de un NIE vinculado a una autorización de residencia."
+  ],
+  "documentos": [
+    "DNI (para inscribirte por internet la primera vez).",
+    "NIE (si eres extranjero y te inscribes por teléfono o en oficina)."
+  ],
+  "pasos": [
+    "Con DNI: inscríbete por internet; la inscripción es inmediata y puedes descargar el documento DARDO.",
+    "Con NIE: llama al 930 886 200 (lunes a viernes, de 8:30 a 14:00) y te atiende personal de las Oficinas de Treball.",
+    "En los 30 días siguientes, completa tu perfil profesional contactando con la Oficina de Treball. Si no, tu inscripción se da de baja.",
+    "Si quieres ir en persona, pide cita previa en la web del SOC."
+  ],
+  "donde": "Por internet, por teléfono (930 886 200) o en una Oficina de Treball.",
+  "cita": {
+    "texto": "Cita previa en las oficinas del SOC.",
+    "url": "https://citaprevia.serveiocupacio.gencat.cat/citapreviacom/?codidioma=ca&cl=1559001&cabecera=1&entidad=SOC"
+  },
+  "tasa": "Gratuito.",
+  "plazo": "Completa tu perfil en 30 días tras inscribirte por internet.",
+  "errores": [
+    "No completar el perfil profesional en 30 días: la inscripción se da de baja."
+  ],
+  "pendiente": [
+    "La página no habla de permiso de trabajo ni distingue ciudadanos UE y no UE.",
+    "Documentos para ir en persona.",
+    "El enlace rápido de la portada del SOC apunta a una página de renovación: usa el trámite de inscripción."
+  ],
+  "fuentes": [
+    {
+      "titulo": "SOC: inscríbete como demandante de empleo",
+      "url": "https://serveiocupacio.gencat.cat/ca/tramits/tramits-persones/inscriu-te-com-a-demandant-docupacio/"
+    }
+  ],
+  "revisado": "2026-11-28"
+}

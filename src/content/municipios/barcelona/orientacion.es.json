@@ -1,0 +1,20 @@
+{
+  "titulo": "Barcelona International Welcome Desk",
+  "intro": "Servicio gratuito y confidencial del Ayuntamiento, en inglés, catalán o castellano. Está pensado para talento internacional (emprendedores, investigadores, profesionales muy cualificados y estudiantes universitarios) y sus familiares. No es un servicio de asesoramiento jurídico para situaciones de vulnerabilidad.",
+  "donde": "C. Roc Boronat, 117. Teléfonos: 010 y 934 027 000.",
+  "cita": {
+    "texto": "Pide cita con el formulario del servicio.",
+    "url": "https://empreses.barcelonactiva.cat/es/web/es/biw?serviceid=17"
+  },
+  "tasa": "Gratuito.",
+  "pendiente": [
+    "El enlace de cita no se ha abierto: comprobar que funciona."
+  ],
+  "fuentes": [
+    {
+      "titulo": "Barcelona International Welcome Desk",
+      "url": "https://www.barcelona.cat/internationalwelcome/es/vive-e-instalate/welcome-desk"
+    }
+  ],
+  "revisado": "2026-11-28"
+}

@@ -1,0 +1,90 @@
+[
+  {
+    "termino": "NIE",
+    "def": "Número de Identidad de Extranjero. Es el número que te identifica en España si eres extranjero."
+  },
+  {
+    "termino": "TIE",
+    "def": "Tarjeta de Identidad de Extranjero. Es la tarjeta que documenta tu autorización de residencia si eres de fuera de la UE."
+  },
+  {
+    "termino": "Certificado de registro de ciudadano de la UE",
+    "def": "Documento que prueba que estás inscrito en el Registro Central de Extranjeros si eres ciudadano de la UE, del EEE o de Suiza y vas a vivir en España más de tres meses."
+  },
+  {
+    "termino": "Padrón",
+    "def": "Lista de las personas que viven en un municipio."
+  },
+  {
+    "termino": "Empadronamiento",
+    "def": "Apuntarte en el padrón del municipio donde vives."
+  },
+  {
+    "termino": "Volante de empadronamiento",
+    "def": "Papel que certifica que estás empadronado. En Barcelona se llama «volant de residència»."
+  },
+  {
+    "termino": "Cita previa",
+    "def": "Hora reservada para que te atiendan en una oficina."
+  },
+  {
+    "termino": "Cl@ve",
+    "def": "Sistema para identificarte por internet ante la Administración."
+  },
+  {
+    "termino": "Certificado digital",
+    "def": "Archivo que te identifica por internet y sirve para firmar documentos oficiales."
+  },
+  {
+    "termino": "CAP",
+    "def": "Centro de Atención Primaria. Es tu centro de salud."
+  },
+  {
+    "termino": "TSI",
+    "def": "Tarjeta sanitaria individual. En Cataluña la da el CatSalut."
+  },
+  {
+    "termino": "CIP",
+    "def": "Código de identificación personal de tu tarjeta sanitaria en Cataluña."
+  },
+  {
+    "termino": "CatSalut",
+    "def": "Servicio Catalán de la Salud."
+  },
+  {
+    "termino": "Tasa 790",
+    "def": "Impreso para pagar en un banco la tasa de algunos trámites de extranjería. El código 012 es el de la TIE y del certificado de registro."
+  },
+  {
+    "termino": "EX17",
+    "def": "Formulario para pedir la TIE."
+  },
+  {
+    "termino": "EX18",
+    "def": "Formulario para pedir la inscripción en el Registro Central de Extranjeros (certificado de ciudadano de la UE)."
+  },
+  {
+    "termino": "Número de la Seguridad Social",
+    "def": "Número con el que la Seguridad Social te identifica. También se llama número de afiliación."
+  },
+  {
+    "termino": "TA.1",
+    "def": "Modelo de formulario de la Seguridad Social para pedir el número y cambiar datos."
+  },
+  {
+    "termino": "Oficina de Extranjería",
+    "def": "Oficina donde se presentan los trámites de extranjería."
+  },
+  {
+    "termino": "OAC",
+    "def": "Oficina de Atención Ciudadana del ayuntamiento."
+  },
+  {
+    "termino": "SOC",
+    "def": "Servei Públic d'Ocupació de Catalunya. Es el servicio público de empleo de Cataluña."
+  },
+  {
+    "termino": "DARDO",
+    "def": "Documento que prueba que estás inscrito como persona que busca trabajo en Cataluña."
+  }
+]

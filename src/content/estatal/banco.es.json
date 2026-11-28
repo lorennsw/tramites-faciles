@@ -1,0 +1,50 @@
+{
+  "id": "banco",
+  "nivel": "estatal",
+  "titulo": "Abrir una cuenta bancaria",
+  "resumen": "Una cuenta bancaria sirve para cobrar tu sueldo y pagar recibos. Esta ficha es información general: la app no recomienda ningún banco. Existe la «cuenta de pago básica», que los bancos están obligados a ofrecer.",
+  "quien": "Cualquier persona que necesite una cuenta. Tienen derecho a la cuenta de pago básica quienes residen legalmente en la UE (aunque no tengan domicilio fijo), las personas solicitantes de asilo y quienes no tienen permiso de residencia pero no pueden ser expulsadas.",
+  "requisitos": [
+    "Para la cuenta de pago básica: residir legalmente en la UE (la página no aclara qué documento lo demuestra)."
+  ],
+  "documentos": [
+    "Tu documento de identidad. Cada banco puede pedir otros: pregunta antes cuáles.",
+    "Información que el banco te pida para cumplir la ley contra el blanqueo de capitales (si no la das, pueden negarte la cuenta)."
+  ],
+  "pasos": [
+    "Pregunta en varios bancos qué comisiones tiene la cuenta.",
+    "Pregunta si ofrecen la cuenta de pago básica.",
+    "Lleva tus documentos y la información que te pidan.",
+    "Lee el contrato antes de firmar y pide una copia."
+  ],
+  "donde": "En cualquier entidad bancaria, en oficina o por internet.",
+  "tasa": "La cuenta de pago básica tiene una comisión máxima de 3 euros al mes, según el Banco de España. Es gratuita para algunos colectivos vulnerables si cumplen las condiciones que fija la ley.",
+  "errores": [
+    "Firmar sin entender las comisiones.",
+    "Pensar que no tienes derecho a una cuenta básica sin preguntarlo."
+  ],
+  "relacionados": [
+    "nie-ue",
+    "tie"
+  ],
+  "pendiente": [
+    "Lista exacta de documentos para abrir la cuenta.",
+    "Qué se considera «residencia legal» para este derecho.",
+    "Qué hacer si el banco rechaza la apertura (solo se detalla la reclamación por la gratuidad)."
+  ],
+  "fuentes": [
+    {
+      "titulo": "Banco de España: cuenta de pago básica",
+      "url": "https://clientebancario.bde.es/pcb/es/menu-horizontal/productosservici/cuentasdepositos/cuentascorriente/guia-textual/CuentadepagoBasica/que-es-.html"
+    },
+    {
+      "titulo": "Banco de España: quién puede pedirla",
+      "url": "https://clientebancario.bde.es/pcb/es/menu-horizontal/productosservici/cuentasdepositos/cuentascorriente/guia-textual/CuentadepagoBasica/quienes-pueden-solicitarla-.html"
+    },
+    {
+      "titulo": "Banco de España: comisiones",
+      "url": "https://clientebancario.bde.es/pcb/es/menu-horizontal/productosservici/cuentasdepositos/cuentascorriente/guia-textual/CuentadepagoBasica/comisiones.html"
+    }
+  ],
+  "revisado": "2026-11-28"
+}

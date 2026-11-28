@@ -11,6 +11,7 @@ export default function RootLayout() {
       <Stack screenOptions={{ headerStyle: { backgroundColor: t.bg }, headerTintColor: t.text }}>
         <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
         <Stack.Screen name="tramite/[id]" options={{ title: 'Trámite' }} />
+        <Stack.Screen name="glosario" options={{ title: 'Glosario' }} />
       </Stack>
       </ProgressProvider>
     </ProfileProvider>

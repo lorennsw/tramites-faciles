@@ -1,0 +1,45 @@
+{
+  "id": "clave",
+  "nivel": "estatal",
+  "titulo": "Certificado digital y Cl@ve",
+  "resumen": "Son dos formas de identificarte por internet ante la Administración. Cl@ve es un sistema de identidad electrónica. El certificado digital de la FNMT es un archivo que te identifica y sirve para firmar. Con ellos haces trámites sin ir a una oficina.",
+  "quien": "Cualquier persona que quiera hacer trámites oficiales por internet. Según la FNMT, pueden pedir el certificado las personas extranjeras mayores de edad con DNI o NIE.",
+  "requisitos": [
+    "Para el certificado digital de la FNMT: tener DNI o NIE y ser mayor de edad (o menor emancipado)."
+  ],
+  "documentos": [
+    "DNI o NIE (para el certificado de la FNMT).",
+    "Para Cl@ve: la página principal no dice qué documentos hacen falta."
+  ],
+  "pasos": [
+    "Cl@ve: elige una forma de registro (videoidentificación por internet, carta de invitación, certificado electrónico o DNIe, o presencial en una Oficina de Registro).",
+    "Certificado FNMT: elige una vía (videoidentificación, acreditación presencial en una oficina, DNIe o dispositivo móvil).",
+    "Sigue los pasos de la web oficial que elijas."
+  ],
+  "donde": "Por internet (videoidentificación) o en una oficina de registro o de acreditación.",
+  "tasa": "La FNMT dice que el certificado se obtiene de forma gratuita. Revisa su lista de precios antes de dar el coste por cerrado.",
+  "errores": [
+    "Usar páginas que no son la oficial: hay webs que cobran por este trámite."
+  ],
+  "relacionados": [
+    "seguridad-social",
+    "nie-ue"
+  ],
+  "pendiente": [
+    "Documentos exigidos para Cl@ve.",
+    "Si una persona extranjera sin DNI ni NIE puede registrarse en Cl@ve.",
+    "Validez del certificado.",
+    "Lista de precios de la FNMT."
+  ],
+  "fuentes": [
+    {
+      "titulo": "Cl@ve",
+      "url": "https://clave.gob.es/"
+    },
+    {
+      "titulo": "FNMT: certificado de persona física",
+      "url": "https://www.sede.fnmt.gob.es/certificados/persona-fisica"
+    }
+  ],
+  "revisado": "2026-11-28"
+}
